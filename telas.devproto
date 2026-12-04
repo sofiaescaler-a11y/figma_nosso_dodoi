@@ -1,0 +1,266 @@
+{
+	"version": 1,
+	"nodes": [
+		{
+			"id": "20g1gug",
+			"type": "frame",
+			"name": "home page",
+			"preset": "custom",
+			"x": 118,
+			"y": -155,
+			"w": 1440,
+			"h": 1756,
+			"fill": "#FFFFFF",
+			"radius": 0,
+			"opacity": 1,
+			"visible": true,
+			"locked": false,
+			"clip": true,
+			"children": [
+				{
+					"id": "tilefzf",
+					"type": "image",
+					"name": "filhote de cachorro e gato.jpg",
+					"src": "imagens/filhote de cachorro e gato.jpg",
+					"fit": "cover",
+					"x": 115,
+					"y": -157,
+					"w": 1449,
+					"h": 935,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "vdh2ulf",
+					"type": "rect",
+					"name": "Retângulo 1",
+					"x": 116,
+					"y": -158,
+					"w": 1468,
+					"h": 149,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 0,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-vdh2ulf",
+							"type": "solid",
+							"color": "#ffffff",
+							"opacity": 0.5,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "r46f5b9",
+					"type": "rect",
+					"name": "Retângulo 3",
+					"x": -213,
+					"y": 561,
+					"w": 1977,
+					"h": 708,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 0,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-r46f5b9",
+							"type": "solid",
+							"color": "#ffffff",
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "08xid9s",
+					"type": "rect",
+					"name": "Retângulo 4",
+					"x": 168,
+					"y": 607,
+					"w": 407,
+					"h": 167,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#3C8F9A",
+					"strokeWidth": 5,
+					"radius": 20,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-08xid9s",
+							"type": "solid",
+							"color": "#ace2d4",
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "2jifa1l",
+					"type": "rect",
+					"name": "Retângulo 4 (cópia)",
+					"x": 636,
+					"y": 605,
+					"w": 407,
+					"h": 167,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#3C8F9A",
+					"strokeWidth": 5,
+					"radius": 20,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-08xid9s",
+							"type": "solid",
+							"color": "#ace2d4",
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "mtzd9oo",
+					"type": "rect",
+					"name": "Retângulo 4 (cópia) (cópia)",
+					"x": 1103,
+					"y": 604,
+					"w": 407,
+					"h": 167,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#3C8F9A",
+					"strokeWidth": 5,
+					"radius": 20,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-08xid9s",
+							"type": "solid",
+							"color": "#ace2d4",
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				}
+			],
+			"padding": [
+				0,
+				0,
+				0,
+				0
+			],
+			"shadows": [],
+			"outline": {
+				"width": 0,
+				"style": "solid",
+				"color": "#0D99FF",
+				"offset": 0
+			},
+			"filters": {}
+		}
+	]
+}
